@@ -66,6 +66,11 @@ The compatibility work uses a game-specific Vulkan compatibility layer and targe
 > [!IMPORTANT]
 > **The developer's current tested result is a stable 60 FPS on the RX 580 configuration.** Actual results may vary with the game scene, graphics settings, driver, and system configuration; the reported result is not a universal FPS guarantee.
 
+> [!WARNING]
+> **Hardware compatibility is verified only on the AMD Radeon RX 580 Series used for development and testing.** I do not guarantee that this fix will work on other GPU models or architectures, and I cannot take responsibility for compatibility failures on hardware that has not been tested.
+>
+> **4GB VRAM cards are not guaranteed to work**, including cards from the AMD Radeon RX 400 / RX 500 series. During my testing, the game used approximately **5GB of VRAM at the lowest observed point**. This is a developer-observed usage figure, not an official minimum requirement, but it means 4GB cards may run out of video memory and fail to work correctly.
+
 ---
 
 ## ⚠️ Supported Game Version
@@ -208,15 +213,17 @@ Avoid changing several settings at once; reproducible measurements make performa
 
 | GPU | Compatibility Status |
 |:---|:---|
-| AMD Radeon RX 580 Series | Primary development and testing target |
-| Other AMD Radeon RX 580 models | Not independently verified unless stated in release notes |
+| AMD Radeon RX 580 Series (tested configuration) | Verified development and testing target |
+| AMD Radeon RX 400 / RX 500 Series with 4GB VRAM | Not guaranteed; not verified |
 | Other AMD Polaris GPUs | Not verified |
 | Other AMD GPU architectures | Not verified |
 | NVIDIA GPUs | Not verified |
 | Intel GPUs | Not verified |
 
-> [!NOTE]
-> The primary target is the RX 580 Series. Similar GPU names or architectures do not guarantee identical results. Driver support, device capabilities, memory, and system configuration can all affect compatibility.
+> [!WARNING]
+> Compatibility has only been verified on the tested RX 580 Series configuration. Do not assume that the fix will work on other cards, even when they belong to the same GPU generation.
+>
+> The game used approximately **5GB of VRAM at the lowest observed point during developer testing**. This is not an official minimum specification, but 4GB VRAM cards may not have enough memory to run the game reliably. Compatibility on RX 400 / RX 500 cards with 4GB VRAM is therefore not guaranteed.
 
 ---
 
