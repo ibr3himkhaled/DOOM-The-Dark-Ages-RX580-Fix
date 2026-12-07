@@ -74,7 +74,6 @@ The compatibility work uses a game-specific Vulkan compatibility layer and targe
 |:---|:---|
 | Game | DOOM: The Dark Ages |
 | Game edition | Steam |
-| Steam App ID | `3017860` |
 | Tested Steam Build ID | **`27066359`** |
 | Platform | Windows |
 | GPU target | AMD Radeon RX 580 Series |
