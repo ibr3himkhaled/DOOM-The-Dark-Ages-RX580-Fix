@@ -61,10 +61,10 @@ The compatibility work uses a game-specific Vulkan compatibility layer and targe
 - The game has been confirmed to launch into actual gameplay on the target RX 580 configuration.
 - Extended gameplay sessions have been observed without the game exiting.
 - The compatibility fix has been tested with the Steam build listed below.
-- Performance is a separate limitation from launch compatibility. The developer's latest reported result was approximately **7–9 FPS**, even with low in-game settings; performance work and testing must be considered separately from the successful launch result.
+- The developer has since resolved the performance bottleneck and reports **stable 60 FPS** on the tested RX 580 configuration.
 
 > [!IMPORTANT]
-> **Successfully reaching gameplay does not mean the game is guaranteed to run at a playable frame rate.** Performance depends on the scene, graphics workload, driver, and system configuration. No universal FPS target or performance guarantee is made.
+> **The developer's current tested result is a stable 60 FPS on the RX 580 configuration.** Actual results may vary with the game scene, graphics settings, driver, and system configuration; the reported result is not a universal FPS guarantee.
 
 ---
 
@@ -103,7 +103,7 @@ Game updates can change executable code, shaders, rendering behavior, or other c
 - Graphics-pipeline and command-submission compatibility work.
 - Testing on a real AMD Radeon RX 580 Series.
 - Confirmed launch into actual gameplay on Steam Build ID `27066359`.
-- Stability and performance investigated separately, with no unsupported FPS guarantees.
+- Stable 60 FPS reported on the developer's tested RX 580 configuration.
 - Release packages and installation instructions distributed through GitHub Releases when published.
 
 The exact components and changes included in each version are documented in that release's notes.
@@ -185,7 +185,7 @@ The goal is to preserve the game's normal Windows/Steam installation while provi
 
 The project has passed an important compatibility milestone: the game reaches actual gameplay on the target RX 580 system, and extended sessions have been observed without the game exiting.
 
-**Launch compatibility and performance are two different measurements.** The latest reported performance on the developer's RX 580 was approximately 7–9 FPS, including with low in-game settings. This is not presented as a playable-performance result, and further performance work may be required.
+The performance bottleneck has been addressed. The developer now reports **stable 60 FPS** on the tested RX 580 configuration. Results can vary by scene, resolution, settings, driver version, and system configuration.
 
 Actual results can vary with scene complexity, graphics settings, driver behavior, CPU load, and the exact game build.
 
@@ -258,7 +258,7 @@ These are the developer's tested configuration details, not minimum or universal
 
 ### The Game Reaches Gameplay but Runs Slowly
 
-Reaching gameplay confirms that the launch path is working, but it does not guarantee a high or playable frame rate. Record the scene, resolution, settings, driver version, and available CPU/GPU utilization data when reporting the issue.
+The developer's current tested configuration reaches stable 60 FPS. If you experience lower performance, record the scene, resolution, settings, driver version, and available CPU/GPU utilization data when reporting the issue.
 
 ### The Fix Stops Working After a Steam Update
 
