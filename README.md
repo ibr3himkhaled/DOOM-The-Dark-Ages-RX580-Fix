@@ -5,12 +5,12 @@
 
 **An independent Windows compatibility project for AMD Polaris graphics hardware.**
 
-![GPU](https://img.shields.io/badge/GPU-AMD_RX_580_2048SP-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
+![GPU](https://img.shields.io/badge/GPU-RX_580_Series-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Graphics](https://img.shields.io/badge/API-Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)
-![Target](https://img.shields.io/badge/Architecture-AMD_Polaris-ED1C24?style=for-the-badge)
+![Architecture](./assets/amd-polaris-badge.svg)
 
-**Developed and tested primarily on an AMD Radeon RX 580 2048SP 8GB.**
+**Developed and tested primarily on an AMD Radeon RX 580 Series.**
 
 </div>
 
@@ -52,7 +52,7 @@ This is one of several independent AMD Polaris compatibility projects.
 
 This project provides a custom **Windows graphics-compatibility solution for DOOM: The Dark Ages**, focused on getting the game to run on older AMD Polaris hardware that is not supported by the game's normal hardware requirements.
 
-The primary target is the **AMD Radeon RX 580 2048SP 8GB (Polaris / GFX8)**.
+The primary target is the **AMD Radeon RX 580 Series (Polaris / GFX8)**.
 
 The compatibility work uses a game-specific Vulkan compatibility layer and targeted handling of shader and graphics-pipeline behavior. The components are designed to work together as one fix; do not mix files from different builds or releases.
 
@@ -77,7 +77,7 @@ The compatibility work uses a game-specific Vulkan compatibility layer and targe
 | Steam App ID | `3017860` |
 | Tested Steam Build ID | **`27066359`** |
 | Platform | Windows |
-| GPU target | AMD Radeon RX 580 2048SP 8GB |
+| GPU target | AMD Radeon RX 580 Series |
 
 > [!IMPORTANT]
 > **Build ID `27066359` is the Steam build confirmed during testing.** Compatibility with other builds, future updates, or other game editions must not be assumed until they have been tested.
@@ -101,7 +101,7 @@ Game updates can change executable code, shaders, rendering behavior, or other c
 - Custom game-specific Vulkan compatibility layer.
 - Targeted shader and SPIR-V compatibility handling.
 - Graphics-pipeline and command-submission compatibility work.
-- Testing on a real AMD Radeon RX 580 2048SP 8GB.
+- Testing on a real AMD Radeon RX 580 Series.
 - Confirmed launch into actual gameplay on Steam Build ID `27066359`.
 - Stability and performance investigated separately, with no unsupported FPS guarantees.
 - Release packages and installation instructions distributed through GitHub Releases when published.
@@ -209,7 +209,7 @@ Avoid changing several settings at once; reproducible measurements make performa
 
 | GPU | Compatibility Status |
 |:---|:---|
-| AMD Radeon RX 580 2048SP 8GB | Primary development and testing target |
+| AMD Radeon RX 580 Series | Primary development and testing target |
 | Other AMD Radeon RX 580 models | Not independently verified unless stated in release notes |
 | Other AMD Polaris GPUs | Not verified |
 | Other AMD GPU architectures | Not verified |
@@ -217,7 +217,7 @@ Avoid changing several settings at once; reproducible measurements make performa
 | Intel GPUs | Not verified |
 
 > [!NOTE]
-> The primary target is the RX 580 2048SP 8GB. Similar GPU names or architectures do not guarantee identical results. Driver support, device capabilities, memory, and system configuration can all affect compatibility.
+> The primary target is the RX 580 Series. Similar GPU names or architectures do not guarantee identical results. Driver support, device capabilities, memory, and system configuration can all affect compatibility.
 
 ---
 
@@ -225,7 +225,7 @@ Avoid changing several settings at once; reproducible measurements make performa
 
 | Component | Developer Test Configuration |
 |:---|:---|
-| GPU | AMD Radeon RX 580 2048SP 8GB GDDR5 |
+| GPU | AMD Radeon RX 580 Series 8GB GDDR5 |
 | GPU Architecture | AMD Polaris / GCN 4 / GFX8 |
 | CPU | Intel Core i5-12400F |
 | RAM | 16GB |
