@@ -25,7 +25,7 @@ This repository holds the documentation and the release package for the layer. I
 The v1.0 release package contains:
 
 ```
-Play DOOM - RX580.exe
+Play DOOM - RX580.bat
 README.txt
 layer\VK_LAYER_DOOM_RX580_COMPAT.dll
 layer\VK_LAYER_DOOM_RX580_COMPAT.json
@@ -92,7 +92,7 @@ If you want to keep a working setup, keep a copy of the game folder that you kno
 2. If the game folder already has a `layer` folder, move it aside (for example rename it to `layer_backup`) or copy it somewhere safe.
 3. Extract the whole release zip directly into the game folder, next to `DOOMTheDarkAges.exe`, not into a subfolder.
 
-You should end up with `Play DOOM - RX580.exe` and `README.txt` next to `DOOMTheDarkAges.exe`, plus `layer\VK_LAYER_DOOM_RX580_COMPAT.dll` and `layer\VK_LAYER_DOOM_RX580_COMPAT.json`.
+You should end up with `Play DOOM - RX580.bat` and `README.txt` next to `DOOMTheDarkAges.exe`, plus `layer\VK_LAYER_DOOM_RX580_COMPAT.dll` and `layer\VK_LAYER_DOOM_RX580_COMPAT.json`.
 
 No installer, administrator rights, or registry changes are used.
 
@@ -100,15 +100,13 @@ No installer, administrator rights, or registry changes are used.
 
 ## Launch
 
-Double-click **`Play DOOM - RX580.exe`** in the game folder. It opens no console window: it checks the build, sets the environment and starts the game.
+Double-click **`Play DOOM - RX580.bat`** in the game folder.
 
 - Never launch through Steam: that does not use this launcher's environment, so the layer will not be loaded.
 - Never use an old `Play DOOM - RX580 Fix.exe` if you still have one (it patches an obsolete entry point and crashes this build).
 - Never use a DIAG `.bat` file.
 
-The launcher computes the `.exe` hash, clears inherited `DOOM_*` diagnostic variables, sets the tested environment, and starts `DOOMTheDarkAges.exe` directly. If the hash is wrong or the layer files are missing, it shows the expected and found values or the missing file in a message box and does not start the game.
-
-The launcher is not code-signed, so Windows SmartScreen may warn the first time you run it. That is expected for an unsigned executable.
+The launcher computes the `.exe` hash, clears inherited `DOOM_*` diagnostic variables, sets the tested environment, and starts `DOOMTheDarkAges.exe` directly. If the hash is wrong or the layer files are missing, it prints the expected and found values or the missing file and does not start the game.
 
 ---
 
@@ -156,7 +154,7 @@ This launcher clears `DOOM_SPVDUMP`, so shader dumps are not written. If older d
 
 1. Close the game.
 2. Delete the `layer` folder you extracted, or restore your backup by renaming `layer_backup` back to `layer`.
-3. Delete `Play DOOM - RX580.exe` and `README.txt`.
+3. Delete `Play DOOM - RX580.bat` and `README.txt`.
 4. Optionally delete `%TEMP%\doom_layer_*.log`, `%TEMP%\doom_rtstub.log`, and any `%TEMP%\doom_spv*` folders.
 
 Nothing was written to the Windows registry, and this package does not modify any game files.
@@ -187,3 +185,4 @@ This is an independent, community-developed compatibility project. It is not aff
 DOOM and all related names, trademarks, and game assets belong to their respective owners. This repository distributes compatibility components and documentation only; it does not include the game or copyrighted game assets.
 
 The layer is unsigned, modifies the game process at runtime, and is tested on a single hardware and software configuration. Use it at your own discretion, and keep a copy of your working game folder before installing it.
+
