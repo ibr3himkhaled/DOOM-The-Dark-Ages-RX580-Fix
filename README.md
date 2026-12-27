@@ -52,6 +52,7 @@ There is no installer. The launcher sets environment variables for the game proc
 | File | `DOOMTheDarkAges.exe` |
 | Size | 131,031,456 bytes |
 | File version | 1.0.0.1 |
+| Game build | 26633253 |
 | Date | 13 November 2026 |
 | SHA256 | `B4BAE8961C8EE364294118A648E6E0955D6466A2977E5EE3946489A4DB05F386` |
 
@@ -72,14 +73,13 @@ The SHA256 line must be `B4BAE8961C8EE364294118A648E6E0955D6466A2977E5EE3946489A
 
 ## Steam, and why the build check matters
 
-The same version of the game from Steam also works with this layer; there is nothing Steam-specific in it. The problem is that Steam updates the game in the background without asking, and a newer build changes the code the layer patches. After such an update the game may freeze in gameplay or crash on load.
+The repack and the Steam copy of build 26633253 are the same file: the same `DOOMTheDarkAges.exe`, the same size, and the same SHA256. Both pass the hash check and both work with this layer.
 
-That is exactly what the build check is for. If your `.exe` is not the exact build listed above, the launcher prints the expected and found hashes and does not start the game at all, so an updated copy fails safely instead of freezing halfway through a level.
+The real Steam risk is updates. Steam updates the game in the background without asking, and an update produces a different build, which changes the code the layer patches. That is exactly what the build check is for: after an update your `.exe` no longer matches, so the launcher prints the expected and found hashes and does not start the game at all. An updated copy fails safely instead of freezing halfway through a level.
 
 Consequences to be aware of:
 
 - If Steam has already updated your copy, this package will refuse to run until a version of the layer built for that `.exe` is released.
-- Steam installs use Steam's own `DOOMTheDarkAges.exe`, which is a different file from the one above even at the same game version, so the check will also refuse a Steam copy. This package is released and tested for the exact `.exe` hash above; a Steam build needs its own entry before it can be supported.
 - Do not launch through Steam regardless: the launcher's environment is what loads the layer, and Steam does not use it.
 
 If you want to keep a working setup, keep a copy of the game folder that you know runs, and do not let Steam update that copy.
@@ -140,7 +140,7 @@ This launcher clears `DOOM_SPVDUMP`, so shader dumps are not written. If older d
 
 ## Known limits
 
-- Only this exact `DOOMTheDarkAges.exe` build is supported (hash above). That includes Steam copies, whose `.exe` differs.
+- Only this exact `DOOMTheDarkAges.exe` build is supported (build 26633253, hash above). The repack and the Steam copy of that build are the same file; any newer build, including one Steam has updated to, is not supported.
 - Tested on one machine only: Radeon RX 580 2048SP 8 GB, Windows 11 build 22631, AMD display driver 31.0.21927.6001 / AMDVLK 9.2.10.279. Other GPUs, drivers, AMDVLK versions, and Windows versions are untested.
 - The 42-minute clean session used an instrumented copy of the same fix code that adds live counters and a periodic log line. Memory and resource counts stayed flat and the game closed normally. That session used quiet logging, not this launcher's verbose setting. Longer sessions are untested, and whether an older ~1.5-hour freeze seen before this release is fixed has not been proven.
 - Startup has not been proven reliable in every case: two diagnostic runs with extra test flags stalled during loading and exited with an access violation (0xC0000005). The cause was not fixed. Those test flags are not used by this release launcher, and the 42-minute run reached gameplay.
