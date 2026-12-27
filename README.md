@@ -1,7 +1,7 @@
 <div align="center">
 
 # DOOM: The Dark Ages
-## AMD Radeon RX 580 Compatibility Layer — v1.0
+## AMD Radeon RX 580 Compatibility Layer
 
 **A Vulkan compatibility layer that gets DOOM: The Dark Ages running on AMD Polaris-class cards.**
 
@@ -53,7 +53,7 @@ There is no installer. The launcher sets environment variables for the game proc
 | Size | 131,031,456 bytes |
 | File version | 1.0.0.1 |
 | Game build | 26633253 |
-| Date | 13 November 2026 |
+| Date | 16 November 2026 |
 | SHA256 | `B4BAE8961C8EE364294118A648E6E0955D6466A2977E5EE3946489A4DB05F386` |
 
 > [!WARNING]
