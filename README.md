@@ -3,35 +3,119 @@
 # DOOM: The Dark Ages
 ## AMD Radeon RX 580 Compatibility Layer
 
-**A Vulkan compatibility layer that gets DOOM: The Dark Ages running on AMD Polaris-class cards.**
+**A community-developed Vulkan compatibility layer for AMD Polaris GPUs.**
 
-![GPU](https://img.shields.io/badge/GPU-RX_580_Series-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
+![GPU](https://img.shields.io/badge/GPU-AMD_RX_580-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
+![API](https://img.shields.io/badge/API-Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Graphics](https://img.shields.io/badge/API-Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)
-![Architecture](./assets/amd-polaris-badge.svg)
+![Status](https://img.shields.io/badge/Status-Working-28A745?style=for-the-badge)
+![Target](https://img.shields.io/badge/Target-AMD_Polaris-ED1C24?style=for-the-badge)
 
-**Tested on a Radeon RX 580 2048SP, 8 GB.**
+**Developed and tested primarily on the AMD Radeon RX 580 2048SP 8GB.**
 
 </div>
 
 ---
 
-## What this is
+## ❤️ Support My Work
 
-A Vulkan compatibility layer for DOOM: The Dark Ages on AMD Polaris-class cards (tested on a Radeon RX 580 2048SP, 8 GB). It spoofs `shaderFloat16` support, filters faulty descriptor writes, stubs and fills ray-tracing entry points, and clamps zero-byte `vkAllocateMemory` requests to 4096 bytes. Ray tracing is not rendered; the game runs without ray tracing.
+Hi, I'm **Ibrahim Khaled**, an independent developer from Egypt, working on compatibility fixes that help older AMD graphics cards run modern games.
 
-This repository holds the documentation and the release package for the layer. It does not contain the layer's source code.
+Developing these projects takes countless hours of research, reverse engineering, graphics API investigation, shader analysis, debugging, and repeated testing. I dedicate my personal time and resources to finding solutions that allow people with older hardware to enjoy modern games.
 
-The v1.0 release package contains:
+I want to be completely honest with you. **Life in Egypt has become extremely difficult financially, and I'm struggling to cover my living expenses while trying to continue this independent development work.**
 
-```
+I genuinely love what I do, and I want to continue developing compatibility fixes, supporting more games, and helping the gaming community. However, maintaining these projects and continuing development has become increasingly difficult without financial support.
+
+**I genuinely need your financial support to keep going.**
+
+Your contributions will help me cover my living expenses, dedicate more time to development, maintain existing projects, and continue researching compatibility solutions for older AMD GPUs.
+
+<div align="center">
+
+### ☕ Support Development
+
+**Your financial support can make a real difference in helping me continue this work.**
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_Me-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/ibr3himkhaled)
+
+[![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/IbrahimKhaled011)
+
+**My compatibility fixes will remain free and publicly available.**
+
+Your support helps me continue doing what I love, improve existing projects, and bring more compatibility fixes to the community.
+
+**Thank you for believing in my work and helping me move forward. ❤️**
+
+</div>
+
+---
+
+## 🎮 Explore My Other Game Fixes
+
+Looking for compatibility fixes for other games?
+
+Check out my GitHub repositories to discover more game fixes and compatibility projects.
+
+[**Browse All My Game Fixes on GitHub →**](https://github.com/ibr3himkhaled?tab=repositories)
+
+---
+
+## 📥 Download
+
+**Download the fix from here.** There is no installer and no GitHub Release: the download is a single archive containing the launcher and the layer files.
+
+[⬇️ **Download DOOM: The Dark Ages RX 580 Fix**](https://stly.link/PASTE-YOUR-SHORT-LINK-HERE)
+
+<!-- Download link placeholder: replace PASTE-YOUR-SHORT-LINK-HERE with the short link for the release archive, for example https://stly.link/doomrx580. -->
+
+The archive contains:
+
+```text
 Play DOOM - RX580.bat
 README.txt
 layer\VK_LAYER_DOOM_RX580_COMPAT.dll
 layer\VK_LAYER_DOOM_RX580_COMPAT.json
 ```
 
-There is no installer. The launcher sets environment variables for the game process only, and nothing is written to the Windows registry.
+Extract it and follow the installation steps below. Nothing is installed into Windows and nothing is written to the registry.
+
+---
+
+## Overview
+
+This project provides a custom Vulkan compatibility layer that allows **DOOM: The Dark Ages** to run on AMD Polaris-class graphics cards, particularly the **Radeon RX 580 8GB**, which is not officially supported by the game.
+
+The layer is loaded into the game process by the included launcher and works around the graphics capabilities the game expects but that Polaris hardware and its Vulkan driver do not provide. Specifically, it:
+
+- Spoofs `shaderFloat16` support.
+- Filters faulty descriptor writes.
+- Stubs and fills ray-tracing entry points.
+- Clamps zero-byte `vkAllocateMemory` requests to 4096 bytes.
+
+Ray tracing is not rendered. The game runs with ray tracing effectively disabled, which is why it can start and play on this hardware.
+
+The project has been developed and tested on an **AMD Radeon RX 580 2048SP 8GB**. Compatibility and performance on other Polaris cards, drivers, and game builds may vary.
+
+> [!IMPORTANT]
+> **You must launch the game using `Play DOOM - RX580.bat` when using this compatibility layer.**
+>
+> The launcher is the intended entry point. Starting `DOOMTheDarkAges.exe` directly, or launching through Steam, does not load the layer and the game will not run correctly.
+
+This repository holds the documentation and the release package for the layer. It does not contain the layer's source code.
+
+---
+
+## Features
+
+- Enables DOOM: The Dark Ages to run on AMD Polaris-class GPUs, tested on the RX 580 2048SP 8GB.
+- A custom Vulkan layer (`VK_LAYER_DOOM_RX580_COMPAT`) loaded only into the game process.
+- A dedicated `Play DOOM - RX580.bat` launcher that sets the tested environment.
+- A built-in game build check that refuses to start on an unsupported `.exe`.
+- Ray-tracing entry points stubbed and filled so the game's initialization completes.
+- Descriptor and memory workarounds for known driver limitations.
+- No installer, no administrator rights, and no registry changes.
+- Complete rollback by deleting the files that were extracted.
 
 ---
 
@@ -45,7 +129,7 @@ There is no installer. The launcher sets environment variables for the game proc
 
 ---
 
-## Supported game build
+## ⚠️ Supported Game Build
 
 | Item | Value |
 |:---|:---|
@@ -57,13 +141,13 @@ There is no installer. The launcher sets environment variables for the game proc
 | SHA256 | `B4BAE8961C8EE364294118A648E6E0955D6466A2977E5EE3946489A4DB05F386` |
 
 > [!WARNING]
-> The layer writes to fixed offsets inside the `.exe` and has no internal build check. On any other build it can corrupt memory. Do not use it on another build.
+> **The layer writes to fixed offsets inside the `.exe` and has no internal build check. On any other build it can corrupt memory. Do not use it on another build.**
 
-### Verify the game build first
+### Verify the Game Build First
 
 Open a Command Prompt in the game folder and run:
 
-```
+```text
 certutil -hashfile DOOMTheDarkAges.exe SHA256
 ```
 
@@ -71,7 +155,7 @@ The SHA256 line must be `B4BAE8961C8EE364294118A648E6E0955D6466A2977E5EE3946489A
 
 ---
 
-## Steam, and why the build check matters
+## Steam, and Why the Build Check Matters
 
 The repack and the Steam copy of build 26633253 are the same file: the same `DOOMTheDarkAges.exe`, the same size, and the same SHA256. Both pass the hash check and both work with this layer.
 
@@ -86,19 +170,34 @@ If you want to keep a working setup, keep a copy of the game folder that you kno
 
 ---
 
-## Install
+## Installation
 
-1. Close the game.
-2. If the game folder already has a `layer` folder, move it aside (for example rename it to `layer_backup`) or copy it somewhere safe.
-3. Extract the whole release zip directly into the game folder, next to `DOOMTheDarkAges.exe`, not into a subfolder.
+### Step 1 — Download
+
+Download the release archive from the **Download** section at the top of this README.
+
+**[⬇️ Download DOOM: The Dark Ages RX 580 Fix](https://stly.link/PASTE-YOUR-SHORT-LINK-HERE)**
+
+Extract the archive with 7-Zip, WinRAR, or another compatible archive manager.
+
+### Step 2 — Back Up and Close the Game
+
+Close the game completely.
+
+If the game folder already has a `layer` folder, move it aside (for example rename it to `layer_backup`) or copy it somewhere safe.
+
+### Step 3 — Install the Fix
+
+Extract the whole release archive directly into the game folder, next to `DOOMTheDarkAges.exe`, not into a subfolder.
 
 You should end up with `Play DOOM - RX580.bat` and `README.txt` next to `DOOMTheDarkAges.exe`, plus `layer\VK_LAYER_DOOM_RX580_COMPAT.dll` and `layer\VK_LAYER_DOOM_RX580_COMPAT.json`.
 
+> [!IMPORTANT]
+> **There is no Windows installer.** The files are copied manually, and the launcher and its `layer` folder must stay together in the game folder.
+
 No installer, administrator rights, or registry changes are used.
 
----
-
-## Launch
+### Step 4 — Launch the Game
 
 Double-click **`Play DOOM - RX580.bat`** in the game folder.
 
@@ -110,11 +209,11 @@ The launcher computes the `.exe` hash, clears inherited `DOOM_*` diagnostic vari
 
 ---
 
-## Verify it is working
+## Verify It Is Working
 
 After launching, look in `%TEMP%` (usually `C:\Users\<you>\AppData\Local\Temp`) for a new `doom_layer_<pid>.log`, where `<pid>` is the game process ID. Near the start of the log you should see lines like these (the ICD path can differ):
 
-```
+```text
 Loaded AMD ICD from: amdvlk64.dll
 GetPhysicalDeviceFeatures2: shaderFloat16 spoofed to TRUE
 RTFILL2: filled 18 of 18 RT table entries
@@ -127,7 +226,7 @@ The game should reach the main menu and load into gameplay. The layer log is ver
 
 ---
 
-## Logs and disk use
+## Logs and Disk Use
 
 Each launch writes to `%TEMP%`:
 
@@ -138,7 +237,7 @@ This launcher clears `DOOM_SPVDUMP`, so shader dumps are not written. If older d
 
 ---
 
-## Known limits
+## Known Limitations
 
 - Only this exact `DOOMTheDarkAges.exe` build is supported (build 26633253, hash above). The repack and the Steam copy of that build are the same file; any newer build, including one Steam has updated to, is not supported.
 - Tested on one machine only: Radeon RX 580 2048SP 8 GB, Windows 11 build 22631, AMD display driver 31.0.21927.6001 / AMDVLK 9.2.10.279. Other GPUs, drivers, AMDVLK versions, and Windows versions are untested.
@@ -150,7 +249,100 @@ This launcher clears `DOOM_SPVDUMP`, so shader dumps are not written. If older d
 
 ---
 
-## Roll back completely
+## GPU Compatibility
+
+| GPU | Compatibility Status |
+|:---|:---|
+| AMD Radeon RX 580 2048SP 8GB | Primary development and testing target |
+| AMD Radeon RX 580 8GB | Same Polaris architecture; not individually verified |
+| Other AMD Radeon RX 400 / RX 500 GPUs with 8GB VRAM | Untested |
+| AMD Radeon Polaris GPUs with 4GB VRAM | Untested; not recommended |
+| Other AMD GPUs | Not verified |
+| NVIDIA GPUs | Not verified |
+| Intel GPUs | Not verified |
+
+> [!NOTE]
+> The **AMD Radeon RX 580 2048SP 8GB** is the primary target and the only configuration this fix has been tested on. Do not assume that another Polaris GPU will behave identically; GPU model, memory capacity, driver version, and AMDVLK version can affect compatibility.
+
+---
+
+## Tested Hardware and Software
+
+The fix was developed and tested using the following configuration:
+
+| Component | Specification |
+|:---|:---|
+| GPU | AMD Radeon RX 580 2048SP 8GB (Polaris / GCN 4) |
+| CPU | Intel Core i5-12400F |
+| RAM | 16GB |
+| Operating System | Windows 11 build 22631 |
+| Graphics Driver | AMD display driver 31.0.21927.6001 |
+| AMDVLK | 9.2.10.279 |
+| Vulkan Loader | 1.3.250.0 |
+| Graphics API | Vulkan compatibility layer |
+
+Results may differ on other configurations.
+
+---
+
+## Troubleshooting
+
+### The Game Does Not Start
+
+- Confirm that you launched the game through **`Play DOOM - RX580.bat`**, not `DOOMTheDarkAges.exe` and not Steam.
+- Confirm that the release archive was extracted into the game folder itself, not into a subfolder.
+- Confirm that `layer\VK_LAYER_DOOM_RX580_COMPAT.dll` and `layer\VK_LAYER_DOOM_RX580_COMPAT.json` are present next to the `.exe`.
+- Confirm that `vulkan-1.dll` is in the game folder.
+- Run `certutil -hashfile DOOMTheDarkAges.exe SHA256` and compare it with the hash above. The launcher refuses to start on a mismatch and prints both values.
+- Check whether security software quarantined the layer DLL.
+
+### The Launcher Refuses to Start the Game
+
+The launcher prints the expected and found `.exe` hashes, or the name of a missing file. A hash mismatch means the installed game build is not the supported build; a missing file means the archive was not extracted correctly or was partially removed.
+
+### The Layer Log Says the AMD ICD Could Not Be Loaded
+
+`ERROR: Failed to load AMD ICD!` means `amdvlk64.dll` was not found through your AMD display driver. The layer cannot work without AMDVLK. Install or reinstall a recent AMD display driver that ships AMDVLK, and confirm that `amdvlk64.dll` is registered as a Vulkan ICD on your system.
+
+### Crashes or Startup Stalls
+
+- Confirm that you are using the files from a single release.
+- Confirm that you did not keep an old `Play DOOM - RX580 Fix.exe` in the folder.
+- Record the Windows version, AMD driver version, AMDVLK version, and whether the problem occurs at startup or in gameplay.
+- Attach the relevant part of `doom_layer_<pid>.log` when opening an issue.
+
+### The Game Freezes During Play
+
+A long-session freeze was seen on the developer's machine during development and has not been fully explained. If you encounter it, note how long the session ran before the freeze and attach `doom_layer_<pid>.log`. Do not assume that reinstalling the fix resolves it.
+
+### Performance Is Lower Than Expected
+
+The game runs without ray tracing on this hardware, and performance depends on the scene, resolution, graphics settings, driver version, and translation-layer overhead. Report the area, the approximate frame rate, and your settings when reporting a performance problem.
+
+---
+
+## Reporting Issues
+
+Before opening an issue, include as many of the following details as possible:
+
+- GPU model and VRAM capacity.
+- CPU and system RAM.
+- Windows version and build.
+- AMD display driver version and AMDVLK version.
+- Game build number and the `.exe` SHA256.
+- Compatibility-fix release version.
+- Confirmation that the game was started through `Play DOOM - RX580.bat`.
+- Whether the problem occurs at startup or during gameplay.
+- Steps to reproduce the problem.
+- Relevant logs, screenshots, or a short description of the observed behavior.
+
+[**Open a GitHub Issue**](../../issues)
+
+Please distinguish launch failures, crashes, rendering problems, freezes, and performance issues so each problem can be investigated appropriately.
+
+---
+
+## Roll Back Completely
 
 1. Close the game.
 2. Delete the `layer` folder you extracted, or restore your backup by renaming `layer_backup` back to `layer`.
@@ -161,20 +353,9 @@ Nothing was written to the Windows registry, and this package does not modify an
 
 ---
 
-## Building from source
+## Building From Source
 
 The layer's source code is not part of this repository. The repository hosts the release package and its documentation only, so there is nothing here to build; use the release package as described above.
-
----
-
-## Support my work
-
-I'm **Ibrahim Khaled**, an independent developer working on graphics compatibility for older AMD GPUs. These projects involve graphics API investigation, shader analysis, debugging, and repeated testing on real hardware, and they are shared free of charge.
-
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_Me-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/ibr3himkhaled)
-[![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/IbrahimKhaled011)
-
-[Browse my other game fixes on GitHub](https://github.com/ibr3himkhaled?tab=repositories)
 
 ---
 
@@ -186,3 +367,18 @@ DOOM and all related names, trademarks, and game assets belong to their respecti
 
 The layer is unsigned, modifies the game process at runtime, and is tested on a single hardware and software configuration. Use it at your own discretion, and keep a copy of your working game folder before installing it.
 
+---
+
+## Credits
+
+**Project Author:** [ibr3himkhaled](https://github.com/ibr3himkhaled)
+
+Developed through independent graphics compatibility research, Vulkan layer development, debugging, and testing focused on AMD Polaris hardware.
+
+---
+
+<div align="center">
+
+**The compatibility fix remains free and publicly available. Your financial support helps make continued development possible.**
+
+</div>
