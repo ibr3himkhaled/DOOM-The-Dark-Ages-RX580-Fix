@@ -1,7 +1,7 @@
 <div align="center">
 
 # DOOM: The Dark Ages
-## AMD Radeon RX 580 Compatibility Layer — v1.0
+## AMD Radeon RX 580 Compatibility Layer
 
 **A Vulkan compatibility layer that gets DOOM: The Dark Ages running on AMD Polaris-class cards.**
 
