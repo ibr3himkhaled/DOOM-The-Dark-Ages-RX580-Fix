@@ -110,8 +110,6 @@ The launcher computes the `.exe` hash, clears inherited `DOOM_*` diagnostic vari
 
 The launcher is not code-signed, so Windows SmartScreen may warn the first time you run it. That is expected for an unsigned executable.
 
-If Windows still shows an older launcher icon after you replace the file, that is the icon cache: press F5 in the folder, or restart Explorer, and the current icon appears.
-
 ---
 
 ## Verify it is working
