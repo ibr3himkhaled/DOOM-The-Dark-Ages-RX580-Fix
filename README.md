@@ -8,6 +8,7 @@
 ![GPU](https://img.shields.io/badge/GPU-RX_580_Series-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Graphics](https://img.shields.io/badge/API-Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)
+![Architecture](./assets/amd-polaris-badge.svg)
 
 **Tested on a Radeon RX 580 2048SP, 8 GB.**
 
