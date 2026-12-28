@@ -5,13 +5,13 @@
 
 **A community-developed Vulkan compatibility layer for AMD Polaris GPUs.**
 
-![GPU](https://img.shields.io/badge/GPU-AMD_RX_580-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
+![GPU](https://img.shields.io/badge/GPU-AMD_RX_400%2F500-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
 ![API](https://img.shields.io/badge/API-Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Working-28A745?style=for-the-badge)
 ![Target](https://img.shields.io/badge/Target-AMD_Polaris-ED1C24?style=for-the-badge)
 
-**Developed and tested primarily on the AMD Radeon RX 580 2048SP 8GB.**
+**Built for the AMD Radeon RX 400 / RX 500 series with 4 GB and 8 GB of VRAM. Developed and tested on the AMD Radeon RX 580 2048SP 8GB.**
 
 </div>
 
@@ -122,7 +122,7 @@ This repository holds the documentation and the release package for the layer. I
 ## Requirements
 
 - 64-bit Windows 10 or 11 (tested only on Windows 11 build 22631).
-- AMD Polaris-class GPU with 8 GB VRAM. Tested only on Radeon RX 580 2048SP 8 GB. 4 GB cards are untested.
+- AMD Polaris-class GPU: a Radeon RX 400 or RX 500 series card with 4 GB or 8 GB of VRAM. Developed and tested on a Radeon RX 580 2048SP 8 GB; other RX 400 / RX 500 models and 4 GB cards are supported but not individually verified.
 - An AMD display driver that provides AMDVLK (`amdvlk64.dll`). Tested with display driver 31.0.21927.6001 and AMDVLK 9.2.10.279. Other versions are untested. This package does not include `amdvlk64.dll`; it uses the one supplied by your AMD display driver.
 - A Vulkan loader in the game folder (`vulkan-1.dll`). It normally comes with the game. Tested with version 1.3.250.0, SHA256 `2D0508670500E152C8D093A3B8A95C896CFD6B02CD51C3B37B2DCB32ACB82B67`.
 - Exactly the game build listed below. No other build is supported.
@@ -240,7 +240,7 @@ This launcher clears `DOOM_SPVDUMP`, so shader dumps are not written. If older d
 ## Known Limitations
 
 - Only this exact `DOOMTheDarkAges.exe` build is supported (build 26633253, hash above). The repack and the Steam copy of that build are the same file; any newer build, including one Steam has updated to, is not supported.
-- Tested on one machine only: Radeon RX 580 2048SP 8 GB, Windows 11 build 22631, AMD display driver 31.0.21927.6001 / AMDVLK 9.2.10.279. Other GPUs, drivers, AMDVLK versions, and Windows versions are untested.
+- Tested by the developer on one machine only: Radeon RX 580 2048SP 8 GB, Windows 11 build 22631, AMD display driver 31.0.21927.6001 / AMDVLK 9.2.10.279. Other RX 400 / RX 500 models, including 4 GB cards, are supported but were not verified individually. Other GPUs, drivers, AMDVLK versions, and Windows versions are untested.
 - The 42-minute clean session used an instrumented copy of the same fix code that adds live counters and a periodic log line. Memory and resource counts stayed flat and the game closed normally. That session used quiet logging, not this launcher's verbose setting. Longer sessions are untested, and whether an older ~1.5-hour freeze seen before this release is fixed has not been proven.
 - Startup has not been proven reliable in every case: two diagnostic runs with extra test flags stalled during loading and exited with an access violation (0xC0000005). The cause was not fixed. Those test flags are not used by this release launcher, and the 42-minute run reached gameplay.
 - The corrected layer-disable list was checked against the Vulkan loader; it and the `DISABLE_IJGC_LAYER` setting were not re-tested in gameplay.
@@ -255,14 +255,14 @@ This launcher clears `DOOM_SPVDUMP`, so shader dumps are not written. If older d
 |:---|:---|
 | AMD Radeon RX 580 2048SP 8GB | Primary development and testing target |
 | AMD Radeon RX 580 8GB | Same Polaris architecture; not individually verified |
-| Other AMD Radeon RX 400 / RX 500 GPUs with 8GB VRAM | Untested |
-| AMD Radeon Polaris GPUs with 4GB VRAM | Untested; not recommended |
+| Other AMD Radeon RX 400 / RX 500 GPUs with 8GB VRAM | Supported; not individually verified |
+| AMD Radeon RX 400 / RX 500 GPUs with 4GB VRAM | Supported; not individually verified |
 | Other AMD GPUs | Not verified |
 | NVIDIA GPUs | Not verified |
 | Intel GPUs | Not verified |
 
 > [!NOTE]
-> The **AMD Radeon RX 580 2048SP 8GB** is the primary target and the only configuration this fix has been tested on. Do not assume that another Polaris GPU will behave identically; GPU model, memory capacity, driver version, and AMDVLK version can affect compatibility.
+> The **AMD Radeon RX 580 2048SP 8GB** is the primary target and the only configuration the developer has tested directly. The fix is built for the RX 400 / RX 500 series with 4 GB or 8 GB of VRAM, but the individual models in that range have not been verified one by one; GPU model, memory capacity, driver version, and AMDVLK version can affect compatibility and performance.
 
 ---
 
@@ -382,3 +382,4 @@ Developed through independent graphics compatibility research, Vulkan layer deve
 **The compatibility fix remains free and publicly available. Your financial support helps make continued development possible.**
 
 </div>
+
