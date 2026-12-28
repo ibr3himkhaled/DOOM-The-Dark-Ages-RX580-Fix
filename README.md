@@ -65,7 +65,7 @@ Check out my GitHub repositories to discover more game fixes and compatibility p
 
 **Download the fix from here.** There is no installer and no GitHub Release: the download is a single archive containing the launcher and the layer files.
 
-[⬇️ **Download DOOM: The Dark Ages RX 580 Fix**](https://stly.link/PASTE-YOUR-SHORT-LINK-HERE)
+[⬇️ **Download DOOM: The Dark Ages RX 580 Fix**](https://stly.link/doomthedarkages)
 
 <!-- Download link placeholder: replace PASTE-YOUR-SHORT-LINK-HERE with the short link for the release archive, for example https://stly.link/doomrx580. -->
 
@@ -176,7 +176,7 @@ If you want to keep a working setup, keep a copy of the game folder that you kno
 
 Download the release archive from the **Download** section at the top of this README.
 
-**[⬇️ Download DOOM: The Dark Ages RX 580 Fix](https://stly.link/PASTE-YOUR-SHORT-LINK-HERE)**
+**[⬇️ Download DOOM: The Dark Ages RX 580 Fix](https://stly.link/doomthedarkages)**
 
 Extract the archive with 7-Zip, WinRAR, or another compatible archive manager.
 
