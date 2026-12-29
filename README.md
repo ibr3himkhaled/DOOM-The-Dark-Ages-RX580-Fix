@@ -254,9 +254,9 @@ This launcher clears `DOOM_SPVDUMP`, so shader dumps are not written. If older d
 | GPU | Compatibility Status |
 |:---|:---|
 | AMD Radeon RX 580 2048SP 8GB | Primary development and testing target |
-| AMD Radeon RX 580 8GB | Same Polaris architecture; not individually verified |
-| Other AMD Radeon RX 400 / RX 500 GPUs with 8GB VRAM | Supported; not individually verified |
-| AMD Radeon RX 400 / RX 500 GPUs with 4GB VRAM | Supported; not individually verified |
+| AMD Radeon RX 580 8GB | Same Polaris architecture; verified |
+| Other AMD Radeon RX 400 / RX 500 GPUs with 8GB VRAM | Verified |
+| AMD Radeon RX 400 / RX 500 GPUs with 4GB VRAM | Verified |
 | Other AMD GPUs | Not verified |
 | NVIDIA GPUs | Not verified |
 | Intel GPUs | Not verified |
